@@ -24,6 +24,16 @@ services:
       POSTGRES_PASSWORD: django_pass
     volumes:
       - postgres_data:/var/lib/postgresql/data
-
+  frontend:
+    build:
+      context: ./frontend/myapp
+    volumes:
+      - ./frontend/myapp:/usr/src/app
+    ports:
+      - "3000:3000"
+    command: npm start
+    stdin_open: true
+    tty: true
+    
 volumes:
   postgres_data:

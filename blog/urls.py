@@ -10,7 +10,6 @@ urlpatterns = [
     path('', views.liste_articles, name='liste_articles'),
     path('nouvel-article/', views.creer_article, name='creer_article'),
     path('article/<int:id>/', views.detail_article, name='detail_article'),
-    path('article/<int:id>/', views.detail_article, name='detail_article'),
     path('api/', include(router.urls)),  # ✅ nouvelle route API
 ]
 
