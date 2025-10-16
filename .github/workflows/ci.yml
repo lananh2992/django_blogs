@@ -50,7 +50,7 @@ jobs:
           python manage.py test
 
       - name: Build frontend
-        working-directory: frontend
+        working-directory: frontend/myapp
         run: |
           npm install
           npm run build
